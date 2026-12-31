@@ -1,24 +1,19 @@
 # 2048 Solver
 
-This project is mostly a personal project to help learn rust multi-threading. I uploaded it here because I find it was an intersting project.
-I have not benchmarked it to compare to my previous attempt in java [https://github.com/David-118/2048-Solver](2048 Solver). 
+This project is mostly a personal project to help learn rust multi-threading. I uploaded it here because I find it was an interesting project.
+I have not benchmarked it to compare to my previous attempt in Java, which was my final year university project. 
 
 
-This rewire was largy inspired by coming across the work of [https://github.com/nneonneo/2048-ai](Robert Xiao) towards the end of my project.
-The frankly genius bitwise logic is more or less tranlsated into rust after coming to a sufficent understanding of how it works.
+This rewire was largly inspired by coming across the work of [Robert Xiao](https://github.com/nneonneo/2048-ai) towards the end of my project.
+The bitwise logic is more or less translated into rust after understanding what it did.
 
-Much of the game logic and heusrtic was derived from his work
+Much of the game logic and heuristic was derived from his work
 
-The algorithm used is a basic expectimax algorithm, working off of probabilty rather than a maxium depth. The probabilty threshold was also inspired
-by the same project, but i went with a simple expectimax algorithm, as I already understood it quite well and this project was more about multi-threading
-than the algorithm.
-
-
-If you want to see a 2048 game reach an insainly high score the orgianl is better, this project is only better if you want to stress test your CPU.
+The algorithm used is a basic expecti-max algorithm, working off of probability rather than a maximum depth. The probability threshold was also inspired
+by the same project, but I went with a simple expecti-max algorithm, as I already understood it quite well and this project was more about multi-threading than the algorithm.
 
 
-# Preforamnce
-This project is able to reach 4096 some what frequenly and sometimes 8192 on the deafult setup.
+# Performance
+This project is able to reach 4096 somewhat frequently and sometimes 8192 on the default setup.
+I have not fully benchmarked this version, frankly it makes my CPU reach concerning temperatures.
 
-I have not fully benchmarked this version, frankly it makes my CPU reach concernig temprtures, I am also using signficaly better hardware than when I made the java version.
-From watching a few games it seems to achvie simlar scores to my java version, but can explore the trees to a much greater length.
